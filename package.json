@@ -1,0 +1,21 @@
+{
+  "name": "omp-shortcut-hints",
+  "version": "1.0.0",
+  "description": "Persistent keyboard shortcut hint bar above the omp editor.",
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "omp",
+    "omp-plugin",
+    "shortcuts",
+    "hints"
+  ],
+  "license": "MIT",
+  "omp": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
