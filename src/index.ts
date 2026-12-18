@@ -1,7 +1,7 @@
 import type { ExtensionAPI, ExtensionContext } from "@oh-my-pi/pi-coding-agent";
 
 const HINT_LINE =
-	"Alt+P 模型 · Shift+Tab 思考 · /resume 会话 · /new 新对话 · /hotkeys 全部";
+	"Option+P 模型 · Shift+Tab 思考 · /resume 会话 · /new 新对话 · /hotkeys 全部";
 
 export default function shortcutHints(pi: ExtensionAPI) {
 	const install = (ctx: ExtensionContext) => {
