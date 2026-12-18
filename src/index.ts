@@ -6,7 +6,7 @@ const HINT_LINE =
 export default function shortcutHints(pi: ExtensionAPI) {
 	const install = (ctx: ExtensionContext) => {
 		if (!ctx.hasUI || ctx.agent.kind === "sub") return;
-		ctx.ui.setWidget("shortcut-hints", [HINT_LINE], { placement: "aboveEditor" });
+		ctx.ui.setWidget("shortcut-hints", [HINT_LINE], { placement: "belowEditor" });
 	};
 
 	pi.on("session_start", (_event, ctx) => install(ctx));
